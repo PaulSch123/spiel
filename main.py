@@ -7,6 +7,9 @@ pygame.display.set_mode(RESOLUTION)
 
 while True:
     events = pygame.event.get()
-    if len(events) > 0:
-        print(events)
+    for event in events:
+        if event.type == pygame.QUIT:
+            exit()
+
+
 
