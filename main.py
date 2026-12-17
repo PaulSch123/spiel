@@ -3,7 +3,7 @@ pygame.init()
 
 #Auflösung festlegen
 RESOLUTION = (1024, 768)
-pygame.display.set_mode(RESOLUTION)
+screen = pygame.display.set_mode(RESOLUTION)
 
 #Gameloop
 while True:
@@ -14,5 +14,7 @@ while True:
         if event.type == pygame.QUIT:
             exit()
 
-
+    # Rendern
+    screen.fill((255, 255, 255))
+    pygame.display.flip()
 
